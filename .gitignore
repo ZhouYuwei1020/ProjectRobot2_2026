@@ -6,3 +6,9 @@ venv/
 .idea/
 Thumbs.db
 .DS_Store
+
+# Runtime face data and compiled assets
+faces.json
+*.hex
+*.kmodel
+*.zip
